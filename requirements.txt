@@ -1,0 +1,7 @@
+# FAQ Chatbot - E-commerce (assignment_02)
+python-dotenv>=1.0.0
+datasets>=2.14.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-openai>=0.2.0
+openai>=1.0.0
